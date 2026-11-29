@@ -1,1 +1,2 @@
-hello everyone
+print("hello, hello")
+print("fuck u bitch")
